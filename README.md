@@ -48,10 +48,10 @@ define('DB_NAME', 'mikrotik_db');
 define('DB_USER', 'root');
 define('DB_PASS', '');
 
-define('ROUTER_IP', '192.168.100.2');
+define('ROUTER_IP', '192.168.100.1');
 define('ROUTER_PORT', 8728);
-define('ROUTER_USER', 'ale');
-define('ROUTER_PASS', 'aleal3');
+define('ROUTER_USER', 'test');
+define('ROUTER_PASS', 'test');
 ```
 
 ### 4. Enable Mikrotik API
