@@ -1,0 +1,38 @@
+# Vendor dependencies
+/vendor/
+
+# Environment and config files
+config.php
+.env
+
+# Database files
+*.sql
+*.db
+
+# Log files
+*.log
+/logs/
+
+# Cache and temporary files
+cache/
+tmp/
+*.tmp
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Session files
+*.session

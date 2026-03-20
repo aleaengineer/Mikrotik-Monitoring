@@ -1,0 +1,13 @@
+RewriteEngine On
+
+Options -Indexes
+
+<FilesMatch "^(config\.php|functions\.php|auth\.php|api\.php|database\.sql|composer\.json)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+<FilesMatch "\.(log|sql)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>

@@ -1,0 +1,20 @@
+{
+    "name": "mikrotik-monitor/mikrotik-monitor",
+    "description": "Modern web application for monitoring Mikrotik routers",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "pear2/net_routeros": "dev-master"
+    },
+    "autoload": {
+        "classmap": ["vendor/pear2"]
+    },
+    "authors": [
+        {
+            "name": "Mikrotik Monitor",
+            "email": "admin@mikrotik-monitor.local"
+        }
+    ],
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
